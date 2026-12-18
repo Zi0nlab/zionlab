@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases">Histórico de versões</a> · <a href="LINK_DO_DISCORD">Suporte no Discord</a>
+  <a href="../../releases">Histórico de versões</a> · <a href="https://discord.com/users/695861369366642730">Suporte no Discord</a>
 </p>
 
 ## Novidades da v1.8
@@ -20,7 +20,7 @@
 
 ## Veja o Zionlab em ação
 
-VIDEO_AQUI
+https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
 
 ## O que o Zionlab faz
 
@@ -88,4 +88,4 @@ VIDEO_AQUI
 
 ## Suporte
 
-Fale com a gente no [Discord](LINK_DO_DISCORD) ou abra uma [Issue](../../issues) com a versão do Zionlab (em **Ativação**) e o arquivo de **Ajuda → Gerar diagnóstico**.
+Fale com a gente no [Discord](https://discord.com/users/695861369366642730) ou abra uma [Issue](../../issues) com a versão do Zionlab (em **Ativação**) e o arquivo de **Ajuda → Gerar diagnóstico**.
