@@ -10,15 +10,15 @@
   <a href="../../releases">Histórico de versões</a> · <a href="https://discord.com/users/695861369366642730">Suporte no Discord</a>
 </p>
 
-## Novidades da v2.0
+## Novidades da v2.1
 
-- **Modo frio (NVIDIA, Beta).** Um teste de 5 minutos acha quanto dá para baixar a energia da placa perdendo no máximo 3% de FPS. Menos calor, com volta ao padrão.
-- **Por que travou?** Depois da partida, o Zionlab diz a causa provável dos engasgos e o que fazer.
-- **Antes e depois.** Se o jogo melhorou, uma imagem para compartilhar nas cores do seu tema. Se ficou igual ou piorou, o que segura o jogo e como melhorar.
-- **Placa de vídeo e discos.** Painel da NVIDIA ajustado só nos jogos; TRIM, desfragmentação e teste de velocidade dos discos.
-- **Entrar e sair sem sujeira.** Escolha o tema no instalador e, se desinstalar, desfaça todos os ajustes de uma vez.
+- **Aba Cores (Beta).** Perfis feitos para o painel do seu monitor (IPS, VA, TN, OLED ou Mini LED). Veja o antes e depois, teste na tela por 15 segundos e escolha um para cada jogo.
+- **Procurar atualizações de driver.** O Zionlab acha a versão mais nova para a sua placa de vídeo, baixa do site oficial e confere a assinatura antes de abrir.
+- **Próximo item até os 100%.** Clique no que falta na pontuação e vá direto até a opção, iluminada nas cores do seu tema. Depois, o Zionlab leva ao próximo.
+- **FPS livre com G-Sync.** A v2.0 segurava o FPS na taxa do monitor. A atualização corrige sozinha.
+- **Você decide.** V-Sync e limite de FPS só com a sua resposta, com as vantagens e as desvantagens na tela.
 
-[Ver as notas da v2.0](../../releases/latest)
+[Ver as notas da versão](../../releases/latest)
 
 ## Veja o Zionlab em ação
 
@@ -35,9 +35,11 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
 | 🎮 **Jogos** | Perfis de vídeo para Fortnite, Valorant e outros, e Modo Jogo automático: prioridade para o jogo, apps pesados em segundo plano e Windows Update pausado enquanto você joga. |
 | 📊 **Benchmark** | Meça antes e depois de otimizar: atraso do sistema e FPS dentro do jogo. |
 | 🖥️ **Placa de vídeo** | Latência baixa, energia, textura e Vsync escolhidos para o seu PC, só nos jogos. |
+| 🎨 **Cores** | Vibração, brilho, contraste e gama por monitor e por jogo, com perfis para cada tipo de painel (Beta). A vibração precisa de NVIDIA ou AMD. |
 | 🧊 **Desempenho da placa** | Temperatura e uso da placa medidos enquanto você joga, e modo frio para NVIDIA (Beta). |
 | 🌀 **Ventoinhas** | Temperatura e rotação da placa de vídeo ao vivo. Controle manual em Beta. |
 | ❤️ **Saúde do PC** | O que está pesando agora, temperatura, memória, saúde e velocidade dos discos, e aviso de superaquecimento nas partidas. |
+| 🧩 **Drivers** | O que está desatualizado, com busca de versão nova, backup dos drivers e aviso de BIOS mais nova, só para informar. |
 | 🖱️ **Periféricos** | Mouse, teclado e fone identificados, com o app certo de cada marca e teste de polling. |
 | 🎯 **Mira** | Mira na tela por cima do jogo, com camadas, modelos e uma por jogo. |
 | 🏁 **Partidas** | FPS e engasgos de cada partida, a causa provável das travadas e um relatório para compartilhar. |
@@ -51,6 +53,10 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
   <tr>
     <td width="50%"><img src="docs/imagens/visao-geral.jpg" alt="Visão geral"><br><sub><b>Visão geral:</b> o que falta e o que é recomendado para o seu PC.</sub></td>
     <td width="50%"><img src="docs/imagens/input-lag.jpg" alt="Input Lag"><br><sub><b>Input Lag:</b> cada opção explica o que ganha, o que perde e o risco.</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/imagens/cores.jpg" alt="Cores"><br><sub><b>Cores:</b> perfis para o painel do seu monitor, com antes e depois.</sub></td>
+    <td><img src="docs/imagens/drivers.jpg" alt="Drivers"><br><sub><b>Drivers:</b> procure versões novas direto do fabricante (PC de exemplo).</sub></td>
   </tr>
   <tr>
     <td><img src="docs/imagens/benchmark.jpg" alt="Benchmark"><br><sub><b>Benchmark:</b> compare antes e depois.</sub></td>
@@ -97,10 +103,15 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
 ## Segurança e privacidade
 
 - Ponto de restauração antes de mexer, e cada ajuste guarda o valor original para voltar.
-- Nada é mudado na BIOS: o que é da BIOS vira guia, e você decide.
-- O Zionlab funciona no seu PC. Ele consulta o GitHub só para saber se há versão nova.
+- Nada é mudado na BIOS: o Zionlab avisa se há versão nova e explica os riscos, e você decide.
+- O Zionlab funciona no seu PC. Ele consulta o GitHub para saber se há versão nova e, quando você procura drivers, os sites dos fabricantes e o Windows Update.
+- As cores mudam só na saída da placa de vídeo. O Zionlab não abre nem altera o jogo para isso.
 - O diagnóstico só sai do seu PC se você clicar para mandar ao suporte.
 
 ## Suporte
 
 Fale com a gente no [Discord](https://discord.com/users/695861369366642730) ou abra uma [Issue](../../issues) com a versão do Zionlab (em **Ativação**) e o arquivo de **Ajuda → Gerar diagnóstico**.
+
+## Créditos
+
+Imagens da aba Cores: [TPS Demo do Godot](https://github.com/godotengine/tps-demo), de Juan Linietsky e Fernando Miguel Calabró, licença [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), com ângulos e luzes alterados.
