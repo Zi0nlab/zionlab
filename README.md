@@ -10,14 +10,15 @@
   <a href="../../releases">Histórico de versões</a> · <a href="https://discord.com/users/695861369366642730">Suporte no Discord</a>
 </p>
 
-## Novidades da v1.9
+## Novidades da v2.0
 
-- **Placa de vídeo no ponto certo.** O Zionlab lê a sua placa, o monitor e os jogos e ajusta o painel da NVIDIA só nos jogos, com Desfazer. AMD e Intel estão em Beta.
-- **Análise depois das partidas.** Se a placa ficou no limite, ele pergunta se você quer a latência baixa em Ultra naquele jogo.
-- **Discos.** TRIM no SSD, desfragmentação no HD, teste de velocidade, uso ao vivo e histórico.
-- **Escolha o tema no instalador.** São 14 visuais prontos, e dá para trocar depois no app.
+- **Modo frio (NVIDIA, Beta).** Um teste de 5 minutos acha quanto dá para baixar a energia da placa perdendo no máximo 3% de FPS. Menos calor, com volta ao padrão.
+- **Por que travou?** Depois da partida, o Zionlab diz a causa provável dos engasgos e o que fazer.
+- **Antes e depois.** Se o jogo melhorou, uma imagem para compartilhar nas cores do seu tema. Se ficou igual ou piorou, o que segura o jogo e como melhorar.
+- **Placa de vídeo e discos.** Painel da NVIDIA ajustado só nos jogos; TRIM, desfragmentação e teste de velocidade dos discos.
+- **Entrar e sair sem sujeira.** Escolha o tema no instalador e, se desinstalar, desfaça todos os ajustes de uma vez.
 
-[Ver as notas da v1.9](../../releases/latest)
+[Ver as notas da v2.0](../../releases/latest)
 
 ## Veja o Zionlab em ação
 
@@ -34,10 +35,12 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
 | 🎮 **Jogos** | Perfis de vídeo para Fortnite, Valorant e outros, e Modo Jogo automático: prioridade para o jogo, apps pesados em segundo plano e Windows Update pausado enquanto você joga. |
 | 📊 **Benchmark** | Meça antes e depois de otimizar: atraso do sistema e FPS dentro do jogo. |
 | 🖥️ **Placa de vídeo** | Latência baixa, energia, textura e Vsync escolhidos para o seu PC, só nos jogos. |
+| 🧊 **Desempenho da placa** | Temperatura e uso da placa medidos enquanto você joga, e modo frio para NVIDIA (Beta). |
 | 🌀 **Ventoinhas** | Temperatura e rotação da placa de vídeo ao vivo. Controle manual em Beta. |
 | ❤️ **Saúde do PC** | O que está pesando agora, temperatura, memória, saúde e velocidade dos discos, e aviso de superaquecimento nas partidas. |
 | 🖱️ **Periféricos** | Mouse, teclado e fone identificados, com o app certo de cada marca e teste de polling. |
 | 🎯 **Mira** | Mira na tela por cima do jogo, com camadas, modelos e uma por jogo. |
+| 🏁 **Partidas** | FPS e engasgos de cada partida, a causa provável das travadas e um relatório para compartilhar. |
 | ↩️ **Restauração** | Ponto de restauração, desfazer pacote e "Desfazer tudo". |
 
 **Cada opção vem explicada:** passe o mouse e veja o que você ganha, o que perde e o risco, antes de ligar.
@@ -64,6 +67,10 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
   <tr>
     <td><img src="docs/imagens/placa-de-video.jpg" alt="Placa de vídeo"><br><sub><b>Placa de vídeo:</b> a melhor configuração para o seu PC, com o motivo de cada ajuste.</sub></td>
     <td><img src="docs/imagens/discos.jpg" alt="Discos"><br><sub><b>Discos:</b> otimizar, testar a velocidade e acompanhar.</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/imagens/desempenho.jpg" alt="Desempenho da placa"><br><sub><b>Desempenho da placa:</b> modo frio e temperatura nos jogos (números de exemplo).</sub></td>
+    <td><img src="docs/imagens/relatorio.jpg" alt="Relatório para compartilhar"><br><sub><b>Relatório:</b> o antes e depois para compartilhar (números de exemplo).</sub></td>
   </tr>
   <tr>
     <td><img src="docs/imagens/mira.jpg" alt="Mira"><br><sub><b>Mira:</b> mira na tela, por jogo.</sub></td>
