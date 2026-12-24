@@ -10,13 +10,13 @@
   <a href="../../releases">Histórico de versões</a> · <a href="https://discord.com/users/695861369366642730">Suporte no Discord</a>
 </p>
 
-## Novidades da v2.1
+## Novidades da v2.2
 
-- **Aba Cores (Beta).** Perfis feitos para o painel do seu monitor (IPS, VA, TN, OLED ou Mini LED). Veja o antes e depois, teste na tela por 15 segundos e escolha um para cada jogo.
-- **Procurar atualizações de driver.** O Zionlab acha a versão mais nova para a sua placa de vídeo, baixa do site oficial e confere a assinatura antes de abrir.
-- **Próximo item até os 100%.** Clique no que falta na pontuação e vá direto até a opção, iluminada nas cores do seu tema. Depois, o Zionlab leva ao próximo.
-- **FPS livre com G-Sync.** A v2.0 segurava o FPS na taxa do monitor. A atualização corrige sozinha.
-- **Você decide.** V-Sync e limite de FPS só com a sua resposta, com as vantagens e as desvantagens na tela.
+- **Tutorial dentro do app.** Mostra onde clicar, um passo de cada vez, do ponto de restauração até os 100%. É opcional: você escolhe na instalação e pode ver de novo quando quiser.
+- **Tela Mais FPS.** Descobre o que segura o jogo no seu PC e mostra o que fazer, do maior ganho para o menor. Também testa ajustes durante a partida e só deixa o que der mais FPS.
+- **Overclock leve da placa (Beta).** Procura o limite da sua NVIDIA e testa, sempre com o aviso dos riscos antes.
+- **App animado, se você quiser.** Ícones vivos, ventoinha na rotação real e troca de tema em onda. Tudo para quando outra janela está na frente, e dá para desligar.
+- **Quanto o Zionlab gasta.** Processador, placa de vídeo e memória que o próprio app usa, ao vivo.
 
 [Ver as notas da versão](../../releases/latest)
 
@@ -29,6 +29,7 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
 | | |
 |---|---|
 | ⚡ **Input Lag** | Perfis Seguro, Competitivo e Extremo: timer, plano de energia, placa de vídeo, mouse e teclado, rede e interrupções. |
+| 🚀 **Mais FPS** | O que segura o FPS no seu PC, teste na partida, resolução 3D e controle dos programas que pesam durante o jogo. |
 | 🪟 **Windows** | Ajustes de jogo, energia, privacidade e interface, cada um com o valor original guardado para voltar. |
 | 🧹 **Serviços e apps** | Níveis prontos para desligar o que não serve, programas que abrem com o Windows e apps que vêm de fábrica. |
 | 🔒 **Privacidade** | Telemetria, anúncios e recursos de IA do Windows, em um clique. |
@@ -36,7 +37,7 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
 | 📊 **Benchmark** | Meça antes e depois de otimizar: atraso do sistema e FPS dentro do jogo. |
 | 🖥️ **Placa de vídeo** | Latência baixa, energia, textura e Vsync escolhidos para o seu PC, só nos jogos. |
 | 🎨 **Cores** | Vibração, brilho, contraste e gama por monitor e por jogo, com perfis para cada tipo de painel (Beta). A vibração precisa de NVIDIA ou AMD. |
-| 🧊 **Desempenho da placa** | Temperatura e uso da placa medidos enquanto você joga, e modo frio para NVIDIA (Beta). |
+| 🧊 **Desempenho da placa** | Temperatura e uso da placa medidos enquanto você joga, modo frio e overclock leve para NVIDIA (Beta). |
 | 🌀 **Ventoinhas** | Temperatura e rotação da placa de vídeo ao vivo. Controle manual em Beta. |
 | ❤️ **Saúde do PC** | O que está pesando agora, temperatura, memória, saúde e velocidade dos discos, e aviso de superaquecimento nas partidas. |
 | 🧩 **Drivers** | O que está desatualizado, com busca de versão nova, backup dos drivers e aviso de BIOS mais nova, só para informar. |
@@ -53,6 +54,10 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
   <tr>
     <td width="50%"><img src="docs/imagens/visao-geral.jpg" alt="Visão geral"><br><sub><b>Visão geral:</b> o que falta e o que é recomendado para o seu PC.</sub></td>
     <td width="50%"><img src="docs/imagens/input-lag.jpg" alt="Input Lag"><br><sub><b>Input Lag:</b> cada opção explica o que ganha, o que perde e o risco.</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/imagens/tutorial.jpg" alt="Tutorial"><br><sub><b>Tutorial:</b> mostra onde clicar, um passo de cada vez.</sub></td>
+    <td><img src="docs/imagens/mais-fps.jpg" alt="Mais FPS"><br><sub><b>Mais FPS:</b> o que fazer primeiro neste PC (PC de exemplo).</sub></td>
   </tr>
   <tr>
     <td><img src="docs/imagens/cores.jpg" alt="Cores"><br><sub><b>Cores:</b> perfis para o painel do seu monitor, com antes e depois.</sub></td>
@@ -75,7 +80,7 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
     <td><img src="docs/imagens/discos.jpg" alt="Discos"><br><sub><b>Discos:</b> otimizar, testar a velocidade e acompanhar.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/imagens/desempenho.jpg" alt="Desempenho da placa"><br><sub><b>Desempenho da placa:</b> modo frio e temperatura nos jogos (números de exemplo).</sub></td>
+    <td><img src="docs/imagens/overclock.jpg" alt="Desempenho da placa"><br><sub><b>Desempenho da placa:</b> modo frio e overclock leve, com teste (números de exemplo).</sub></td>
     <td><img src="docs/imagens/relatorio.jpg" alt="Relatório para compartilhar"><br><sub><b>Relatório:</b> o antes e depois para compartilhar (números de exemplo).</sub></td>
   </tr>
   <tr>
@@ -89,7 +94,7 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
 ## Instalação
 
 1. Clique em **Baixar para Windows**, no topo desta página.
-2. Abra o **Zionlab-Setup.exe**, aceite o pedido de administrador e escolha o visual.
+2. Abra o **Zionlab-Setup.exe**, aceite o pedido de administrador, escolha o visual e marque se quer animações e o tutorial.
 3. Pronto: o Zionlab abre sozinho e fica no menu Iniciar. As próximas versões chegam pelo próprio app.
 
 > **Apareceu "O Windows protegeu o computador"?** Clique em **Mais informações → Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem certificado digital.
@@ -98,11 +103,12 @@ https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
 
 **Widget da Xbox Game Bar:** o instalador já oferece instalar o **Zionlab Estatísticas** e a **Zionlab Mira** junto (deixe a caixinha marcada). Depois é só apertar **Win + G** e escolher o widget no menu. Ele também está na Microsoft Store.
 
-<p align="center"><img src="docs/imagens/instalador.jpg" alt="Instalador com escolha de tema" width="420"></p>
+<p align="center"><img src="docs/imagens/instalador.jpg" alt="Instalador com escolha de tema, animações e tutorial" width="420"></p>
 
 ## Segurança e privacidade
 
 - Ponto de restauração antes de mexer, e cada ajuste guarda o valor original para voltar.
+- O overclock vem desligado e só liga se você pedir. Ele pode travar o PC, esquentar mais a placa e afetar a garantia: leia o aviso no app antes.
 - Nada é mudado na BIOS: o Zionlab avisa se há versão nova e explica os riscos, e você decide.
 - O Zionlab funciona no seu PC. Ele consulta o GitHub para saber se há versão nova e, quando você procura drivers, os sites dos fabricantes e o Windows Update.
 - As cores mudam só na saída da placa de vídeo. O Zionlab não abre nem altera o jogo para isso.
