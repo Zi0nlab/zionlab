@@ -10,7 +10,15 @@
   <a href="../../releases">Histórico de versões</a> · <a href="https://discord.com/users/695861369366642730">Suporte no Discord</a>
 </p>
 
-## Novidades da v2.2
+## Novidades da v2.2.1
+
+- **Só muda o PC com o ponto feito.** O ponto de restauração vem antes da primeira mudança. Se o Windows não deixar criar, o app explica e você decide.
+- **Emuladores e virtualização.** Mostra se a virtualização está ligada na BIOS e prepara o Windows para o seu emulador, com aviso do que se perde e desfazer.
+- **Verificar agora.** Confere se o Windows desfez algum ajuste e aplica de novo se você quiser.
+- **Registro e diagnóstico.** Veja tudo o que o Zionlab fez no PC e gere o arquivo para o suporte com um clique.
+- **Correções.** Widgets e Notícias, porcentagem ao desfazer, estado da placa de vídeo e travamentos.
+
+### Chegou na v2.2
 
 - **Tutorial dentro do app.** Mostra onde clicar, um passo de cada vez, do ponto de restauração até os 100%. É opcional: você escolhe na instalação e pode ver de novo quando quiser.
 - **Tela Mais FPS.** Descobre o que segura o jogo no seu PC e mostra o que fazer, do maior ganho para o menor. Também testa ajustes durante a partida e só deixa o que der mais FPS.
@@ -22,7 +30,7 @@
 
 ## Veja o Zionlab em ação
 
-https://github.com/user-attachments/assets/35e3e2a0-b4b9-4245-8d39-628e49ea8d4b
+https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
 
 ## O que o Zionlab faz
 
@@ -39,7 +47,7 @@ https://github.com/user-attachments/assets/35e3e2a0-b4b9-4245-8d39-628e49ea8d4b
 | 🎨 **Cores** | Vibração, brilho, contraste e gama por monitor e por jogo, com perfis para cada tipo de painel (Beta). A vibração precisa de NVIDIA ou AMD. |
 | 🧊 **Desempenho da placa** | Temperatura e uso da placa medidos enquanto você joga, modo frio e overclock leve para NVIDIA (Beta). |
 | 🌀 **Ventoinhas** | Temperatura e rotação da placa de vídeo ao vivo. Controle manual em Beta. |
-| ❤️ **Saúde do PC** | O que está pesando agora, temperatura, memória, saúde e velocidade dos discos, e aviso de superaquecimento nas partidas. |
+| ❤️ **Saúde do PC** | O que está pesando agora, temperatura, memória, saúde e velocidade dos discos, aviso de superaquecimento nas partidas e preparo do Windows para emuladores. |
 | 🧩 **Drivers** | O que está desatualizado, com busca de versão nova, backup dos drivers e aviso de BIOS mais nova, só para informar. |
 | 🖱️ **Periféricos** | Mouse, teclado e fone identificados, com o app certo de cada marca e teste de polling. |
 | 🎯 **Mira** | Mira na tela por cima do jogo, com camadas, modelos e uma por jogo. |
@@ -107,16 +115,17 @@ https://github.com/user-attachments/assets/35e3e2a0-b4b9-4245-8d39-628e49ea8d4b
 
 ## Segurança e privacidade
 
-- Ponto de restauração antes de mexer, e cada ajuste guarda o valor original para voltar.
+- O ponto de restauração vem antes da primeira mudança, e cada ajuste guarda o valor original para voltar. Se o Windows não deixar criar o ponto, você decide se continua.
+- O modo para BlueStacks, LDPlayer, MEmu e Nox desliga a Integridade de Memória, uma proteção do Windows. Ele vem desligado, avisa antes e pode ser desfeito.
 - O overclock vem desligado e só liga se você pedir. Ele pode travar o PC, esquentar mais a placa e afetar a garantia: leia o aviso no app antes.
-- Nada é mudado na BIOS: o Zionlab avisa se há versão nova e explica os riscos, e você decide.
+- Nada é mudado na BIOS: o Zionlab avisa se há versão nova e, se você pedir, reinicia o PC na tela dela. Quem muda é você.
 - O Zionlab funciona no seu PC. Ele consulta o GitHub para saber se há versão nova e, quando você procura drivers, os sites dos fabricantes e o Windows Update.
 - As cores mudam só na saída da placa de vídeo. O Zionlab não abre nem altera o jogo para isso.
 - O diagnóstico só sai do seu PC se você clicar para mandar ao suporte.
 
 ## Suporte
 
-Fale com a gente no [Discord](https://discord.com/users/695861369366642730) ou abra uma [Issue](../../issues) com a versão do Zionlab (em **Ativação**) e o arquivo de **Ajuda → Gerar diagnóstico**.
+Fale com a gente no [Discord](https://discord.com/users/695861369366642730) ou abra uma [Issue](../../issues) com a versão do Zionlab (em **Ativação**) e o arquivo de **Visão geral → Algo deu errado?**.
 
 ## Créditos
 
