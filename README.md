@@ -30,7 +30,7 @@
 
 ## Veja o Zionlab em ação
 
-https://github.com/user-attachments/assets/a91ce009-d330-4d1a-a283-bfe48c227f05
+https://github.com/user-attachments/assets/73e75c0a-2501-4533-a604-f408a182a88d
 
 ## O que o Zionlab faz
 
