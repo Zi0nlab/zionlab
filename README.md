@@ -10,21 +10,21 @@
   <a href="../../releases">Histórico de versões</a> · <a href="https://discord.com/users/695861369366642730">Suporte no Discord</a>
 </p>
 
-## Novidades da v2.2.1
+## Novidades da v2.2.2
+
+- **Um plano de energia, dois modos.** Máximo, para PC de mesa bem refrigerado, e Equilibrado para jogo, que esquenta menos. O Zionlab indica o melhor para o seu PC.
+- **Plano só no jogo.** Se quiser, o PC fica econômico no dia a dia e o plano entra sozinho quando um jogo abre.
+- **Teste de energia na partida.** O Zionlab compara os planos enquanto você joga e usa o que render mais. Se der empate, ele diz.
+- **Regras por programa.** Escolha o que cada programa pode usar durante o jogo.
+- **Aviso de conflito.** Mostra se o Process Lasso, o ParkControl ou o Quick CPU está aberto, e confere se algum programa mudou o seu plano.
+
+### Chegou nas v2.2 e v2.2.1
 
 - **Só muda o PC com o ponto feito.** O ponto de restauração vem antes da primeira mudança. Se o Windows não deixar criar, o app explica e você decide.
-- **Emuladores e virtualização.** Mostra se a virtualização está ligada na BIOS e prepara o Windows para o seu emulador, com aviso do que se perde e desfazer.
-- **Verificar agora.** Confere se o Windows desfez algum ajuste e aplica de novo se você quiser.
-- **Registro e diagnóstico.** Veja tudo o que o Zionlab fez no PC e gere o arquivo para o suporte com um clique.
-- **Correções.** Widgets e Notícias, porcentagem ao desfazer, estado da placa de vídeo e travamentos.
-
-### Chegou na v2.2
-
-- **Tutorial dentro do app.** Mostra onde clicar, um passo de cada vez, do ponto de restauração até os 100%. É opcional: você escolhe na instalação e pode ver de novo quando quiser.
-- **Tela Mais FPS.** Descobre o que segura o jogo no seu PC e mostra o que fazer, do maior ganho para o menor. Também testa ajustes durante a partida e só deixa o que der mais FPS.
+- **Verificar agora, registro e diagnóstico.** Confere se os ajustes continuam valendo, mostra tudo o que foi feito e gera o arquivo para o suporte com um clique.
+- **Emuladores e virtualização.** Mostra se a virtualização está ligada na BIOS e prepara o Windows para o seu emulador, com desfazer.
+- **Tutorial e tela Mais FPS.** O app mostra onde clicar até os 100%, e o que segura o jogo no seu PC.
 - **Overclock leve da placa (Beta).** Procura o limite da sua NVIDIA e testa, sempre com o aviso dos riscos antes.
-- **App animado, se você quiser.** Ícones vivos, ventoinha na rotação real e troca de tema em onda. Tudo para quando outra janela está na frente, e dá para desligar.
-- **Quanto o Zionlab gasta.** Processador, placa de vídeo e memória que o próprio app usa, ao vivo.
 
 [Ver as notas da versão](../../releases/latest)
 
@@ -36,8 +36,8 @@ https://github.com/user-attachments/assets/73e75c0a-2501-4533-a604-f408a182a88d
 
 | | |
 |---|---|
-| ⚡ **Input Lag** | Perfis Seguro, Competitivo e Extremo: timer, plano de energia, placa de vídeo, mouse e teclado, rede e interrupções. |
-| 🚀 **Mais FPS** | O que segura o FPS no seu PC, teste na partida, resolução 3D e controle dos programas que pesam durante o jogo. |
+| ⚡ **Input Lag** | Perfis Seguro, Competitivo e Extremo: timer, plano de energia em dois modos, placa de vídeo, mouse e teclado, rede e interrupções. |
+| 🚀 **Mais FPS** | O que segura o FPS no seu PC, teste de núcleos, prioridade e energia na partida, resolução 3D e controle dos programas que pesam durante o jogo. |
 | 🪟 **Windows** | Ajustes de jogo, energia, privacidade e interface, cada um com o valor original guardado para voltar. |
 | 🧹 **Serviços e apps** | Níveis prontos para desligar o que não serve, programas que abrem com o Windows e apps que vêm de fábrica. |
 | 🔒 **Privacidade** | Telemetria, anúncios e recursos de IA do Windows, em um clique. |
@@ -66,6 +66,9 @@ https://github.com/user-attachments/assets/73e75c0a-2501-4533-a604-f408a182a88d
   <tr>
     <td><img src="docs/imagens/tutorial.jpg" alt="Tutorial"><br><sub><b>Tutorial:</b> mostra onde clicar, um passo de cada vez.</sub></td>
     <td><img src="docs/imagens/mais-fps.jpg" alt="Mais FPS"><br><sub><b>Mais FPS:</b> o que fazer primeiro neste PC (PC de exemplo).</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/imagens/energia.jpg" alt="Teste de energia na partida"><br><sub><b>Teste de energia:</b> compara os planos durante a partida (números de exemplo).</sub></td>
   </tr>
   <tr>
     <td><img src="docs/imagens/cores.jpg" alt="Cores"><br><sub><b>Cores:</b> perfis para o painel do seu monitor, com antes e depois.</sub></td>
@@ -120,6 +123,7 @@ https://github.com/user-attachments/assets/73e75c0a-2501-4533-a604-f408a182a88d
 - O overclock vem desligado e só liga se você pedir. Ele pode travar o PC, esquentar mais a placa e afetar a garantia: leia o aviso no app antes.
 - Nada é mudado na BIOS: o Zionlab avisa se há versão nova e, se você pedir, reinicia o PC na tela dela. Quem muda é você.
 - O Zionlab funciona no seu PC. Ele consulta o GitHub para saber se há versão nova e, quando você procura drivers, os sites dos fabricantes e o Windows Update.
+- O teste de energia muda só o plano do Windows durante a partida, sem tocar no jogo.
 - As cores mudam só na saída da placa de vídeo. O Zionlab não abre nem altera o jogo para isso.
 - O diagnóstico só sai do seu PC se você clicar para mandar ao suporte.
 
