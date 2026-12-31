@@ -10,7 +10,13 @@
   <a href="../../releases">Histórico de versões</a> · <a href="https://discord.com/users/695861369366642730">Suporte no Discord</a>
 </p>
 
-## Novidades da v2.2.2
+## Novidades da v2.2.3
+
+- **Todos os apps que vêm com o Windows.** OneDrive, Copilot, OneNote, Visualizador 3D, Xbox e muitos outros, cada um com a explicação. Os essenciais ficam protegidos.
+- **Barra de tarefas limpa no Windows 10.** Tire o “Notícias e interesses”, o “Reunir Agora” e o botão do Copilot.
+- **Menu lateral melhor.** Mostra quando tem mais opções embaixo, com barra fininha ou setinha.
+
+### Chegou na v2.2.2
 
 - **Um plano de energia, dois modos.** Máximo, para PC de mesa bem refrigerado, e Equilibrado para jogo, que esquenta menos. O Zionlab indica o melhor para o seu PC.
 - **Plano só no jogo.** Se quiser, o PC fica econômico no dia a dia e o plano entra sozinho quando um jogo abre.
